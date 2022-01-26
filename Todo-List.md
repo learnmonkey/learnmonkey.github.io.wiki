@@ -1,2 +1,1 @@
-# Todo List
-- [ ] Finish migrating from ToHTML.com to HighlightJS
+- [ ] Finish migrating from ToHTML.com to HighlightJS (#17)
