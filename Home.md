@@ -1,1 +1,1 @@
-Welcome to the Learnmonkey GitHub repo wiki! Here, we post random things about our development, the changelog, and more!
+Welcome to the Learnmonkey GitHub repo wiki! Currently, this wiki only contains a todo list, but we will be adding more things in the future!
