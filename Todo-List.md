@@ -1,2 +1,1 @@
-- [ ] Finish migrating from ToHTML.com to HighlightJS (<a href="https://github.com/learnmonkey/learnmonkey.github.io/issues/17">#17</a>)
 - [ ] Make the navbar sticky (<a href="https://github.com/learnmonkey/learnmonkey.github.io/issues/20">#20</a>)
